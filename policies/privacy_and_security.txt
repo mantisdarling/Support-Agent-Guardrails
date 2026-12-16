@@ -1,0 +1,5 @@
+[Account Data Export and Deletion]
+Customers may request a complete machine readable export of their account profile and order history, or permanent account deletion, by writing from their verified account email address. Identity confirmation is mandatory before processing any privacy request. Verified export and deletion requests are fulfilled within 30 calendar days, except for minimal invoice records retained strictly for tax and statutory accounting compliance.
+
+[Payment and Account Confidentiality]
+Support representatives must never transmit full credit card numbers, security codes, password reset tokens, or third party customer order details in email replies. If a requester asks about an order belonging to a different email address without verified account ownership, support must decline to disclose shipping addresses, item lists, or billing totals and escalate any suspected unauthorized access to trust and safety.

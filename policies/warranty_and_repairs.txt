@@ -1,0 +1,5 @@
+[One Year Hardware Warranty Coverage]
+Every branded peripheral, monitor, keyboard, webcam, and ergonomic accessory sold directly through our store includes a 1 year limited hardware warranty starting on the original delivery date. This warranty covers manufacturing defects, dead pixels exceeding three spots on monitors, faulty switches, USB controller failures, and power supply malfunctions under normal office use. Warranty claims require order verification against the customer email or order identifier.
+
+[Warranty Exclusions and Replacement Workflow]
+The 1 year limited warranty does not cover liquid spills, cracked screens caused by physical drops, power surges without surge protection, normal cosmetic wear, or unauthorized third party firmware and hardware modifications. When a manufacturing defect is verified within the warranty period, we ship a replacement unit at zero cost once the defective unit is confirmed by diagnostics or returned via our prepaid RMA label within 10 business days.

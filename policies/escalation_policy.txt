@@ -1,0 +1,5 @@
+[Mandatory Human Escalation Triggers]
+Automated support agents must escalate a ticket immediately to a human specialist whenever any of the following risk or exception conditions appear: active bank chargebacks, legal or attorney threats, reports of duplicate card charges requiring payment ledger reconciliation, missing order numbers that cannot be located after checking the customer email account, or recurring software outage reports such as 5xx checkout failures and API webhook timeouts.
+
+[Specialist Routing Queues and SLA Targets]
+Escalated tickets are routed to one of three specialized queues based on incident type. Billing disputes, fraud alerts, duplicate charges, chargebacks, and legal notices go to the trust and safety queue with a 30 minute response SLA. Application crashes, checkout 500 errors, and 504 webhook timeouts route to engineering oncall with a 60 minute response SLA. Unresolved order discrepancies, enterprise bulk sales inquiries, and conflicting customer requests route to senior support with a 120 minute SLA.

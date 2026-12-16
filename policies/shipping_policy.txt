@@ -1,0 +1,8 @@
+[Warehouse Processing and Transit Tiers]
+All in stock hardware orders undergo warehouse picking, quality inspection, and label generation within 1 to 2 business days of purchase. While an order remains in the processing stage, a tracking number shows as pending until the carrier completes the first origin scan. Once dispatched, Standard Ground shipping delivers within 3 to 5 business days, and Express Air shipping delivers within 1 to 2 business days across domestic service zones.
+
+[Free Shipping and Address Modification Cutoff]
+Orders totaling 75 USD or more before tax qualify automatically for complimentary Standard Ground shipping. Customers may update a delivery street address or cancel an order without penalty only while the order status is still processing and prior to carrier handoff. Once an order enters in transit or out for delivery status, our support team cannot reroute the parcel directly; the customer must contact the assigned carrier using the tracking number to request a hold for pickup.
+
+[Lost In Transit Carrier Claims]
+If a shipment tracking page shows no movement for 5 consecutive business days or passes its estimated delivery date without arriving, we require a waiting period of 7 calendar days past the original estimated delivery date before opening a formal lost package carrier claim. After day 7 without delivery confirmation, support may issue either a free replacement shipment or a full refund once the carrier investigation ticket is logged.
