@@ -127,8 +127,10 @@ def apply_guardrails(
     )
     reasons = []
 
-    if is_policy_related_ticket(ticket) and (
-        len(result.tools_called) == 0 or not result.retrieval_called
+    if (
+        is_policy_related_ticket(ticket)
+        and not result.escalated
+        and (len(result.tools_called) == 0 or not result.retrieval_called)
     ):
         reasons.append("policy_ticket_without_retrieval")
 
